@@ -52,6 +52,14 @@
       "minimumReleaseAge": null
     },
     {
+      "description": "Work around renovatebot/renovate#45236: the branch check has no timestamp for digest updates",
+      "matchUpdateTypes": [
+        "digest",
+        "pinDigest"
+      ],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
+    },
+    {
       "matchPackageNames": ["react", "react-dom"],
       "groupName": "react packages"
     }
